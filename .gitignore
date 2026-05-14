@@ -1,0 +1,10 @@
+train.csv
+test.csv
+sampleSubmission.csv
+*.zip
+outputs/
+__pycache__/
+*.pyc
+Machine-Learning-is-Fun/
+.dscode/
+.vscode/
